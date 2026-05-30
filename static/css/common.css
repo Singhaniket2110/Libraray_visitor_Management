@@ -847,24 +847,3 @@ body,
 body * {
     transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
 }
-/* FOOTER */
-.site-footer {
-    background: rgba(255, 255, 255, 0.08);
-    backdrop-filter: blur(10px);
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    color: rgba(255, 255, 255, 0.85);
-    text-align: center;
-    padding: 18px 20px;
-    margin-top: 40px;
-    font-size: 0.875rem;
-}
-
-.site-footer a {
-    color: rgba(255, 255, 255, 0.95);
-    text-decoration: none;
-    font-weight: 600;
-}
-
-.site-footer a:hover {
-    text-decoration: underline;
-}
